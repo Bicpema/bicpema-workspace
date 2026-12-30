@@ -1,0 +1,19 @@
+[
+  {
+    "name": "bicpema-lib",
+    "package": "@bicpema/lib",
+    "url": "https://github.com/Bicpema/bicpema-lib.git",
+    "dependsOn": []
+  },
+  {
+    "name": "bicpema-cli",
+    "package": "@bicpema/cli",
+    "url": "https://github.com/Bicpema/bicpema-cli.git",
+    "dependsOn": ["bicpema-lib"]
+  },
+  {
+    "name": "bicpema",
+    "url": "https://github.com/Bicpema/bicpema.git",
+    "dependsOn": ["bicpema-lib", "bicpema-cli"]
+  }
+]
