@@ -8,6 +8,7 @@
   },
   "scripts": {
     "setup": "node scripts/setup.js",
+    "dev": "node scripts/dev.js",
     "update": "node scripts/update.js",
     "status": "node scripts/status.js",
     "link": "node scripts/link.js",
